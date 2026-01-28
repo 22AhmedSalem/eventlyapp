@@ -1,0 +1,30 @@
+{
+  "language": "Language",
+  "english": "English",
+  "arabic": "Arabic",
+  "theme": "Theme",
+  "skip": "Skip",
+  "next": "Next",
+  "letsStart": "Let's Start",
+  "getStarted": "Get Started",
+  "title1": "Personalize Your Experience",
+  "desc1": "Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+  "title2": "Find Events That Inspire You",
+  "desc2": "Dive into a world of events crafted to fit your unique interests. Whether you're into live music, art workshops, professional networking, or simply discovering new experiences, we have something for everyone.",
+  "title3": "Effortless Event Planning",
+  "desc3": "Take the hassle out of organizing events with our all-in-one planning tools. From setting up invites and managing RSVPs to scheduling reminders and coordinating details, we've got you covered.",
+  "title4": "Connect with Friends & Share Moments",
+  "desc4": "Make every event memorable by sharing the experience with others. Our platform lets you invite friends, keep everyone in the loop, and celebrate moments together.",
+
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "forget_password": "Forget Password?",
+    "login_with_google": "Log in with Google",
+    "register": "Register",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "confirm_password": "Confirm Password",
+    "create_account": "Create Account"
+
+}
